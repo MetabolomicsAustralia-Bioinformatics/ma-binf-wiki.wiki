@@ -26,8 +26,8 @@ You'll then be presented with the KEGG/HMDB/etc. ID, submit data.
 3. **Data Integrity Check** - Verify that MetaboAnalyst.ca successfully read the number of samples and metabolites that you uploaded, and that two groups were detected. Click `Skip` to ignore missing value estimation. This is actually slightly misleading; selecting `skip` will impute missing values with the smallest non-zero missing value in your uploaded data.
 4. **Normalization** - As usual, select "normalization by median" and "log transformation" (against this bioinformatician's judgement). Click **Normalize** to carry out the normalization, then **Proceed** to view the result.
 5. **Specify pathway analysis algorithms**
- * Pathway Enrichment Analysis - Select `**Global Test**`
- * Pathway Topology Analysis - Select `**Relative-betweenness Centrality**`
+ * Pathway Enrichment Analysis - Select `Global Test`
+ * Pathway Topology Analysis - Select `Relative-betweenness Centrality`
  * Select a pathway library - choose your organism
  * Specify a reference metabolome: keep the default selection: "Use all compounds in the selected pathways"
  * Click **Submit** to proceed.
