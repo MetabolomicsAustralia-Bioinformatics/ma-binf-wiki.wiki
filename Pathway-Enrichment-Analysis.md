@@ -55,7 +55,9 @@ The heart of `globaltest` is a variant of linear regression (generalized linear 
 
 ### Appendix
 
-* Why don't I pay that much attention to "pathway impact"? - in summary, "pathways" were rather a mathematical over-abstraction of "things connected to other things". Unfortunately, the biological meaning of each node (actually, each compound) is promptly lost in this abstraction into a mathematical network. Analysis of pathway impact should include, somehow, Michaelis-Menten kinetics. 
+**Why don't I pay that much attention to "pathway impact"?**
+
+In summary, "pathways" were rather a mathematical over-abstraction of "things connected to other things". Unfortunately, the biological meaning of each node (actually, each compound) is promptly lost in this abstraction into a mathematical network. Analysis of pathway impact should include, somehow, Michaelis-Menten kinetics. 
 
 See [here] for a long-form analysis. 
 
