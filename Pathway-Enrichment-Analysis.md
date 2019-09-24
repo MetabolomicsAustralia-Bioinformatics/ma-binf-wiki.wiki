@@ -41,10 +41,17 @@ This returns a table with the columns:
 * p, -log(p), Holm p, FDR: various incarnations of the p-value, of which FDR is of primary interest.
 * Impact: A topological measure of "pathway impact", depending on the algorithm selected. As mentioned, I don't wouldn't pay too much attention to this, because the impact of a pathway should be the result of an actual biological analysis, not from a graph-theoretic computation.
 
+### How It Works (Roughly)
+
+The heart of `globaltest` is a variant of linear regression (generalized linear model with a link function, for the interested), where all the metabolites and their coefficients are the independent variables, and the dependent variable are pre-defined functional processes (e.g. glycolysis). The aim is then to assess if the coefficients of regression are significantly different from zero. (More accurately, the the method assumes that all coefficients are identically distributed with a mean 0 and common variance *v*. The null hypothesis is to assess if *v* is nonzero). 
+
 ### Appendix
 
-* Why don't I pay that much attention to "pathway impact"?
+* Why don't I pay that much attention to "pathway impact"? - in summary, "pathways" were rather a mathematical over-abstraction of "things connected to other things". Unfortunately, the biological meaning of each node (actually, each compound) is promptly lost in this abstraction into a mathematical network. Analysis of pathway impact should include, somehow, Michaelis-Menten kinetics. 
+
+See [here] for a long-form analysis. 
 
 ### References
 
 1. [A global test for groups of genes: testing association with a clinical outcome](https://www.ncbi.nlm.nih.gov/pubmed/14693814), Goeman JJ et. al. *(Bioinformatics 2004)*. 
+2. [TopoGSA: network topological gene set analysis](https://academic.oup.com/bioinformatics/article/26/9/1271/201632), Enrico Glaab et. al., *Bioinformatics, Vol. 26, Issue 9, 1 May 2010*
