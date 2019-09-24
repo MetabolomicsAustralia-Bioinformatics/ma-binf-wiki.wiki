@@ -12,4 +12,5 @@ Tools (click through for detailed description and tutorial):
 These are just here as a general tool kit of analysis tools. 
 
 * [Reactome]() - web app that does some exploratory visualization. Has a fairly major drawback that it only accepts, at most, a table of AUC values, *without* group information (i.e. no between-group comparisons are possible). 
-* [Pathview](https://pathview.uncc.edu) - web app which maps genomic or metabolomic data onto a KEGG subnetwork. 
+* [Pathview](https://pathview.uncc.edu) - web app which maps genomic or metabolomic data onto a KEGG subnetwork.
+* [Biocyc ptools](http://bioinformatics.ai.sri.com/ptools/) -  Requires applying for a free academic license using Melbourne Uni credentials. 
