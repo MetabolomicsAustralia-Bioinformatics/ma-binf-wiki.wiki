@@ -2,7 +2,7 @@
 
 Available in the Pathway Analysis module of `MetaboAnalyst.ca.` The word "enrichment" is in parenthesis because this module execute the class of methods called enrichment analysis methods. 
 
-Pathway enrichment investigates the enrichment of pre-defined "subnetworks" of metabolic pathways, instead of the individual metabolites themselves. The unit of study thus becomes the metabolic (sub)network. In particular, pathway enrichment analysis compares a "treatment" group against a "control" group, and assesses if potentially differentially abundant metabolites indicate if pre-defined pathways are potentially more active in the treatment group. 
+Pathway enrichment investigates the enrichment of pre-defined "subnetworks" of metabolic pathways, instead of the individual metabolites themselves. The unit of study thus becomes the metabolic (sub)network. In particular, pathway enrichment analysis compares a "treatment" group against a "control" group, and assesses if potentially differentially abundant metabolites indicate if pre-defined pathways are potentially "different" in the treatment group. Note that we are unable to assess the direction of this differentness; for example, we can only say that "the TCA cycle is behaving differently in the treatment group compared to the control group", but we can't say whether it was more or less active. 
 
 There are 2 kinds of pathway enrichment analysis available:
 
@@ -31,6 +31,7 @@ You'll then be presented with the KEGG/HMDB/etc. ID, submit data.
  * Select a pathway library - choose your organism
  * Specify a reference metabolome: keep the default selection: "Use all compounds in the selected pathways"
  * Click **Submit** to proceed.
+6. **Output** - See below. Click "Submit" again to get to a download screen, where you can download all the results of analysis. 
 
 ### Output
 
