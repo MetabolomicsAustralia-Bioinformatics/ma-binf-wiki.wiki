@@ -14,19 +14,37 @@ There are two methods of assessing significance of enrichment: `globaltest`, or 
 
 There are also two ways of assessing node "importance" via topological (i.e. graph theoretic) methods: relative-between-ness centrality or out-degree centrality. However, topological methods may not be as relevant to metabolomics because the biological importance of a node has no direct relationship to how many other nodes it's connected to (more of my thoughts in appendix section). 
 
+### Quickstart
+
+1. **Start** - from the homepage, select "Pathway Analysis" (roughly 2 o'clock on the wheel)
+2. **Data upload** - You'll be presented with two choices: *"a one-column compound list"* and "*a concentration table*". Select the latter. For the options:
+ * **Group label**: Select "Discrete (Classification)"
+ * **ID Type**: Compound name
+ * **Data format**: Samples in rows. 
+ * **Data File**: choose your file, and upload your data. 
+You'll then be presented with the KEGG/HMDB/etc. ID, submit data. 
+3. **Data Integrity Check** - Verify that MetaboAnalyst.ca successfully read the number of samples and metabolites that you uploaded, and that two groups were detected. Click `Skip` to ignore missing value estimation. This is actually slightly misleading; selecting `skip` will impute missing values with the smallest non-zero missing value in your uploaded data.
+4. **Normalization** - As usual, select "normalization by median" and "log transformation" (against this bioinformatician's judgement). Click **Normalize** to carry out the normalization, then **Proceed** to view the result.
+5. **Specify pathway analysis algorithms**
+ * Pathway Enrichment Analysis - Select `**Global Test**`
+ * Pathway Topology Analysis - Select `**Relative-betweenness Centrality**`
+ * Select a pathway library - choose your organism
+ * Specify a reference metabolome: keep the default selection: "Use all compounds in the selected pathways"
+ * Click **Submit** to proceed.
+
 ### Output
 
 This returns a table with the columns:
 
-* Pathway name: common pathway name.
+* Pathway name: common pathway name. Annoyingly, this does *not* always correspond to KEGG pathway names, e.g. "Glycolysis or Gluconeogenesis" is "Glycolysis / Gluconeogenesis" (or map00010) in KEGG. 
 * Match status: number of hits/ number of compounds in that pathway
 * p, -log(p), Holm p, FDR: various incarnations of the p-value, of which FDR is of primary interest.
 * Impact: A topological measure of "pathway impact", depending on the algorithm selected. As mentioned, I don't wouldn't pay too much attention to this, because the impact of a pathway should be the result of an actual biological analysis, not from a graph-theoretic computation.
 
-### References
-
-1. [A global test for groups of genes: testing association with a clinical outcome](https://www.ncbi.nlm.nih.gov/pubmed/14693814), Goeman JJ et. al. *(Bioinformatics 2004)*. 
-
 ### Appendix
 
 * Why don't I pay that much attention to "pathway impact"?
+
+### References
+
+1. [A global test for groups of genes: testing association with a clinical outcome](https://www.ncbi.nlm.nih.gov/pubmed/14693814), Goeman JJ et. al. *(Bioinformatics 2004)*. 
