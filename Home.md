@@ -16,3 +16,7 @@ These are just here for the record. These are more advanced, but aren't actually
 * [Reactome](https://reactome.org) - web app that does some exploratory visualization. Has a fairly major drawback that it only accepts, at most, a table of AUC values, *without* group information (i.e. no between-group comparisons are possible). 
 * [Pathview](https://pathview.uncc.edu) - web app which maps genomic or metabolomic data onto a KEGG subnetwork.
 * [Biocyc ptools](http://bioinformatics.ai.sri.com/ptools/) -  Requires applying for a free academic license using Melbourne Uni credentials. Still figuring this out.
+
+## `xcms` Parameter Selection
+
+* LCMS - from W4M notes.
