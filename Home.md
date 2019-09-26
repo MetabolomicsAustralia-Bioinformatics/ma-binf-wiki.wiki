@@ -19,4 +19,4 @@ These are just here for the record. These are more advanced, but aren't actually
 
 ## `xcms` Parameter Selection
 
-* LCMS - from W4M notes.
+* [LCMS](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/xcms-lcms) - from W4M notes.
