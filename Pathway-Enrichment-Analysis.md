@@ -1,5 +1,7 @@
 # Pathway (Enrichment) Analysis
 
+## Intro
+
 Available in the Pathway Analysis module of `MetaboAnalyst.ca.` The word "enrichment" is in parenthesis because this module execute the class of methods called enrichment analysis methods. 
 
 Pathway enrichment investigates the enrichment of pre-defined "subnetworks" of metabolic pathways, instead of the individual metabolites themselves (examples of subnetworks: Glycolysis, TCA cycle, pentose phosphate pathway, etc). The unit of study is thus the metabolic subnetwork, rather than the individual metabolites themselves. 
