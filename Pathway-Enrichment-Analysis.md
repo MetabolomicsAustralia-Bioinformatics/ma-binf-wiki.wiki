@@ -42,11 +42,6 @@ You'll then be presented with the KEGG/HMDB/etc. ID, submit data.
 
 This returns a table with the columns:
 
-* Pathway name: common pathway name. Annoyingly, this does *not* always correspond to KEGG pathway names, e.g. "Glycolysis or Gluconeogenesis" in MetaboAnalyst is "Glycolysis / Gluconeogenesis" (or map00010) in KEGG. 
-* Match status: number of hits/ number of compounds in that pathway
-* p, -log(p), Holm p, FDR: various incarnations of the p-value, of which FDR is of primary interest.
-* Impact: A topological measure of "pathway impact", depending on the algorithm selected. As mentioned, I don't wouldn't pay too much attention to this, because the impact of a pathway should be the result of an actual biological analysis, not from a graph-theoretic computation.
-
 | Column name             | Description                                                                                                                                                                                                                                                                   |
 |-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Pathway name            | common pathway name. Annoyingly, this does not always correspond to KEGG pathway names, e.g. "Glycolysis or Gluconeogenesis" in MetaboAnalyst is "Glycolysis / Gluconeogenesis" (or map00010) in KEGG.                                                                        |
