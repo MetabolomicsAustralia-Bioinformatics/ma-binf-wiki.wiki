@@ -1,4 +1,6 @@
-## Pathway Analysis
+*written by [Don Teng](https://github.com/Don86), last updated 1 Nov 2019.*
+
+# Pathway Analysis
 
 *"Statistics is just a formalized treatment of common sense."* - Michael Leeming, quoting someone else.
 
@@ -17,6 +19,6 @@ These are just here for the record. These are more advanced, but aren't actually
 * [Reactome](https://reactome.org) - web app that does some exploratory visualization. Has a fairly major drawback that it only accepts, at most, a table of AUC values, *without* group information (i.e. no between-group comparisons are possible). 
 * [Biocyc ptools](http://bioinformatics.ai.sri.com/ptools/) -  Requires applying for a free academic license using Melbourne Uni credentials. Still figuring this out.
 
-## `xcms` Parameter Selection
+# `xcms` Parameter Selection
 
 * [LCMS](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/xcms-lcms) - from W4M notes.
