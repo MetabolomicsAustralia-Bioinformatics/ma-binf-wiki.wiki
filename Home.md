@@ -22,3 +22,14 @@ These are just here for the record. These are more advanced, but aren't actually
 # `xcms` Parameter Selection
 
 * [LCMS](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/xcms-lcms) - from W4M notes.
+
+# Normalization
+
+At the moment, MA does a log-transformation, and sample-wise median-normalization of the data. I don't know why a log-transform is done. 
+
+There's a [Swedish web tool](http://quantitativeproteomics.org/normalyzerde) that does normalization and comparison of results; I haven't tried it out yet. A web tool named `NOREVA`, based on [2], is also purported somewhere out there, but I never did find it (links within the publication lead to server-errored web pages). 
+
+It looks like `vsn` is a good contender out of all contemporary methods. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity" (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent. 
+
+* [1] [A systematic evaluation of normalization methods in quantitative label-free proteomics, Välikangas T et. al., Brief Bioinform. 2018](https://www.ncbi.nlm.nih.gov/pubmed/27694351)
+* [2] [Performance Evaluation and Online Realization of Data-driven Normalization Methods Used in LC/MS based Untargeted Metabolomics Analysis, Bo Li et. al., Sci Rep 2016.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5153651/#b46)
