@@ -8,7 +8,7 @@
 
 ### Params
 
-These are the non-trivial parameters for `CentWaveParams` object in `xcms`. The information here is either as comprehensive as, or more comprehensive than, then `CentWaveParams` documentation. 
+These are the non-trivial parameters for `CentWaveParams` object in `xcms`. The information here is either as comprehensive as, or more comprehensive than, `CentWaveParams` documentation from `xcms`. 
 
 * `ppm` - related to m/z. Fluctuation of m/z values from scan to scan. Depends on mass spec accuracy.
 * `peakwidth (min, max)` - related to RT. Range of chromatographic peak widths (in seconds). c(20, 50) for HPLC, c(5, 12) for UPLC. The main purpose of `peakwidth` is to roughly estimate the peak width range; it is *not* a threshold. Wavelets used for peak detection are calculated from this parameter. Do not choose minimum peak width to be "too small"; this will not increase sensitivity, but cause peaks to be split. 
