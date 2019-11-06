@@ -11,7 +11,7 @@ The aim of normalization is to convert measurements from different scales onto a
 
 In general, we wish to preserve biological variability (that is, the "natural" variability of measurement inherent to almost any phenomena being studied; e.g. gene expression levels, ion intensity levels, microarray signal intensity), and to remove all other kinds of unwanted variability (e.g. errors in pipetting, sample collection, lab hardware etc.). Note that the terms "biological" and "technical" variability are sufficiently synonymous with "wanted" and "unwanted" variability in most contexts. 
 
-### Problems
+Problems:
 
 * It's difficult to differentiate between biological and technical variability after the fact.
 * It's difficult to deal with situations where it's not possible to normalize away unknown quantities of technical variation even from known sources of technical variability (e.g. dilution amounts/dry weights between different biofluids, e.g. urine and blood samples). 
