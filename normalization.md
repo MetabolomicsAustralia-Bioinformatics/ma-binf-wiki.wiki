@@ -19,7 +19,7 @@ In general, dealing with known sources of technical variability is easy, in the 
 
 One useful paradigm/philosophy/principle of normalization, then, is to apply a blunt instrument approach which preserves only *known sources of variation of interest*, removing all other sources of variation. For instance, to remove variation *between* samples, we may subtract the sample mean from each sample value, such that all sample means are centred to zero. If each of the samples are from different cell types (which have different cell sizes), for example, which we may expect to yield different average levels of a certain metabolite, but difference between cell sizes is *not* the biological factor of interest, then we might choose to ignore this variability between cell types. 
 
-This approach works especially well for experiments with very few (less than half a dozen; ideally only one or two) variables of interest, because it becomes very easy to distinguish between variability of the phenomena under study, and (unwanted) error arising from execution of the experiment. Anything else that detracts from this paradigm becomes trickier to deal with, and this is increasingly problematic in the "*measure everything first, ask questions later*" data-mining approach these days. 
+This approach works especially well for experiments with very few (less than half a dozen; ideally only one or two) variables of interest, because it becomes very easy to distinguish between variability of the phenomena under study, and (unwanted) error arising from execution of the experiment. Anything else that detracts from this paradigm becomes trickier to deal with. 
 
 ### Current Normalization Procedure
 
@@ -36,7 +36,7 @@ The "data science" way around this is to throw all the normalization methods at 
 
 ### `vsn`
 
-It looks like vsn is a good contender out of all contemporary methods, being ranked as the best most of the time according to [2] and [3]. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity"[3] (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent; a variance-stabilizing transform which makes mean and sample un-correlated does help (see the `meanSdPlot()` function in the vsn package).
+It looks like `vsn` is a good contender out of all contemporary methods, being ranked as the best most of the time according to [2] and [3]. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity"[3] (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent; a variance-stabilizing transform which makes mean and sample un-correlated does help (see the `meanSdPlot()` function in the vsn package).
 
 * [1] There is no silver bullet – a guide to low-level data transforms and normalisation methods for microarray data. Kreil DP et. al., Brief Bioinform. (2005)
 * [2] A systematic evaluation of normalization methods in quantitative label-free proteomics, Välikangas T et. al., Brief Bioinform. 2018
