@@ -1,6 +1,6 @@
 # Normalization
 
-This should serve as a first introductory text in normalization, before moving on to the R vignettes that I've written [here](https://github.com/MetabolomicsAustralia-Bioinformatics/my_vignettes).
+This should serve as a first introductory text in normalization, and a review of review papers that I've read. Some accompanying R vignettes that I've written are [here](https://github.com/MetabolomicsAustralia-Bioinformatics/my_vignettes).
 
 ## Why Normalize?
 
@@ -28,9 +28,11 @@ MA currently does a log2 transform, followed by median-normalization. This is si
 * A log transform decouples a *multiplicative error term* into an *additive* one (see [1], model 1). This works for microarray data, where variance increases with signal intensity. A log transform also compresses the range for metabolites that have a large range of values. However, this sometimes has the unintended side effect of increasing (in relative terms) the variance of metabolites that otherwise originally had a low variance. The vignette in the `/vsn` folder illustrates this for a particular LC dataset. 
 * Sample-wise median normalization removes variation *between* samples (regardless of whether this variation is unwanted or not), by shifting (subtracting) each value by the median of the respective sample median. This is used  for microarray data to fit a linear model (See [1], model 1 or 2). 
 
-The "data science" way around this is to throw all the normalization methods at the data, and take a consensus of some kind. This can be somewhat manually achieve with a web tool, [`normalyzerDE`](http://quantitativeproteomics.org/normalyzerde) that does normalization and comparison of results; I haven't tried it out yet. A web tool named `NOREVA`/`Metapre`, based on [3], is also purportedly somewhere out there, but I never did find it (links within the publication are dead).
+The "data science" way around this is to throw all the normalization methods at the data, and take a consensus of some kind. This can be manually achieved with a web tool, [`normalyzerDE`](http://quantitativeproteomics.org/normalyzerde) that does normalization and comparison of results; I haven't tried it out yet. A web tool named `NOREVA`/`Metapre`, based on [3], is also purportedly somewhere out there, but I never did find it (links within the publication are dead).
 
-`vsn` - It looks like `vsn` is a good contender out of all contemporary methods, being ranked as the best most of the time according to [2] and [3]. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity"[3] (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent; a variance-stabilizing transform which makes mean and sample un-correlated does help (see the `meanSdPlot()` function in the vsn package).
+**`vsn`** - It looks like `vsn` is a good contender out of all contemporary methods, being ranked as the best most of the time according to [2] and [3]. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity"[3] (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent; a variance-stabilizing transform which makes mean and sample un-correlated does help (see the `meanSdPlot()` function in the vsn package).
+
+**`Quantile normalization`** - 
 
 One advantage of removing correlation between means and variances is that the t-test requires means and variances to be independent [4].(You may notice that ["uncorrelated" and "independent" are not the same](https://en.wikipedia.org/wiki/Normally_distributed_and_uncorrelated_does_not_imply_independent), but by and large, statistical independence is too difficult to ascertain in practice).
 
