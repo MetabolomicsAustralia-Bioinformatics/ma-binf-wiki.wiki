@@ -25,6 +25,6 @@ It looks like vsn is a good contender out of all contemporary methods, being ran
 
 There's a Swedish web tool that does normalization and comparison of results; I haven't tried it out yet. A web tool named `NOREVA`/`Metapre`, based on [3], is also purported somewhere out there, but I never did find it (links within the publication are dead).
 
-[1] There is no silver bullet – a guide to low-level data transforms and normalisation methods for microarray data. Kreil DP et. al., Brief Bioinform. (2005)
-[2] A systematic evaluation of normalization methods in quantitative label-free proteomics, Välikangas T et. al., Brief Bioinform. 2018
-[3] Performance Evaluation and Online Realization of Data-driven Normalization Methods Used in LC/MS based Untargeted Metabolomics Analysis, Bo Li et. al., Sci Rep 2016.
+* [1] There is no silver bullet – a guide to low-level data transforms and normalisation methods for microarray data. Kreil DP et. al., Brief Bioinform. (2005)
+* [2] A systematic evaluation of normalization methods in quantitative label-free proteomics, Välikangas T et. al., Brief Bioinform. 2018
+* [3] Performance Evaluation and Online Realization of Data-driven Normalization Methods Used in LC/MS based Untargeted Metabolomics Analysis, Bo Li et. al., Sci Rep 2016.
