@@ -5,8 +5,12 @@ This should serve as a first introductory text in normalization, before moving o
 ### Why Normalize
 
 The point of normalization is to preserve biological variability (that is, the "natural" variability of measurement inherent to almost any phenomena being studied; e.g. gene expression levels, ion intensity levels, microarray signal intensity), and to remove all other kinds of unwanted variability (e.g. errors in pipetting, sample collection, lab hardware etc.). Problems:
+
 * It's difficult to tell after the fact which is biological and which is technical variability.
-* It's generally easy to normalize away known sources of technical variability. It's less easy to deal with situations where it's not possible to normalize away unknown quantities of technical variation even from known sources of technical variability (e.g. dilution amounts/dry weights between different biofluids, e.g. urine and blood samples). It's especially difficult to normalize away *unknown* sources of technical variability. 
+* It's generally easy to normalize away known sources of technical variability. It's less easy to deal with situations where it's not possible to normalize away unknown quantities of technical variation even from known sources of technical variability (e.g. dilution amounts/dry weights between different biofluids, e.g. urine and blood samples). 
+* It's especially difficult to normalize away *unknown* sources of technical variability. 
+
+The general principle of normalization, then, is to then apply a blunt instrument method that removes *all* variation (biological or not), and leave only *known sources of variation of interest* - mostly concentrating on *inter-sample variability*. For instance, to remove variation *between* samples, we may subtract the sample mean from each sample value, such that all sample means are centred to zero. If each of the samples are from different biofluids, for example, which we may expect to yield different average levels of a certain metabolite (glucose, for instance, would be higher in blood than in urine), then this difference is simply disregarded as irrelevant. 
 
 ### Current Normalization Procedure
 
