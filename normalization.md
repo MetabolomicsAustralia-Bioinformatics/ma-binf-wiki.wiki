@@ -25,7 +25,7 @@ This approach works especially well for experiments with very few (less than hal
 
 MA currently does a log2 transform, followed by median-normalization. This is similar to the method introduced in [1]. To re-iterate (from [1]), the advantages of this procedure are:
 
-* A log transform decouples a *multiplicative error term* into an *additive* one (see [1], model 1). This works for microarray data, where variance increases with signal intensity. A log transform also compresses the range for metabolites that have a large range of values. However, this sometimes has the unintended side effect of increasing (in relative terms) the variance of metabolites that otherwise only have a small range of values. The vignette in the `/vsn` folder illustrates this for a particular LC dataset. 
+* A log transform decouples a *multiplicative error term* into an *additive* one (see [1], model 1). This works for microarray data, where variance increases with signal intensity. A log transform also compresses the range for metabolites that have a large range of values. However, this sometimes has the unintended side effect of increasing (in relative terms) the variance of metabolites that otherwise originally had a low variance. The vignette in the `/vsn` folder illustrates this for a particular LC dataset. 
 * Sample-wise median normalization removes variation *between* samples (regardless of whether this variation is unwanted or not), by shifting (subtracting) each value by the median of the respective sample median. This is used  for microarray data to fit a linear model (See [1], model 1 or 2). 
 
 ## Recommended Normalization Procedure(s)
