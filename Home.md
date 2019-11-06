@@ -25,11 +25,4 @@ These are just here for the record. These are more advanced, but aren't actually
 
 # Normalization
 
-At the moment, MA does a log-transformation, and sample-wise median-normalization of the data. I don't know why a log-transform is done. 
-
-There's a [Swedish web tool](http://quantitativeproteomics.org/normalyzerde) that does normalization and comparison of results; I haven't tried it out yet. A web tool named `NOREVA`/`Metapre`, based on [2], is also purported somewhere out there, but I never did find it (links within the publication lead to server-errored web pages). 
-
-It looks like `vsn` is a good contender out of all contemporary methods, being ranked as the best most of the time according to [1] and [2]. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity"[2] (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent; a variance-stabilizing transform which makes mean and sample un-correlated does help (see the `meanSdPlot()` function in the `vsn` package). 
-
-* [1] [A systematic evaluation of normalization methods in quantitative label-free proteomics, Välikangas T et. al., Brief Bioinform. 2018](https://www.ncbi.nlm.nih.gov/pubmed/27694351)
-* [2] [Performance Evaluation and Online Realization of Data-driven Normalization Methods Used in LC/MS based Untargeted Metabolomics Analysis, Bo Li et. al., Sci Rep 2016.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5153651/#b46)
+Long, introductory text to normalization [here](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/normalization). 
