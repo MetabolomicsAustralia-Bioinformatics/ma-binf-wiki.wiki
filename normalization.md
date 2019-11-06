@@ -2,11 +2,16 @@
 
 This should serve as a first introductory text in normalization, before moving on to the R vignettes that I've written [here](https://github.com/MetabolomicsAustralia-Bioinformatics/my_vignettes).
 
-### Why Normalize
+## Why Normalize?
 
-The aim of normalization is to preserve biological variability (that is, the "natural" variability of measurement inherent to almost any phenomena being studied; e.g. gene expression levels, ion intensity levels, microarray signal intensity), and to remove all other kinds of unwanted variability (e.g. errors in pipetting, sample collection, lab hardware etc.). Note that the terms "biological" and "technical" variability are sufficiently synonymous with "wanted" and "unwanted" variability in most contexts. 
+The aim of normalization is to convert measurements from different scales onto a common scale of some kind. Examples:
+* Converting measurements in Fahrenheit and Celsius into Kelvin (or to/from each other)
+* Internal calibration curves are constructed by dividing the measured concentrations and intensities of samples by the measured concentrations and intensities of standards. 
+* If technical replicates from the same samples were processed on separate machines, and one machine is known to give more output than another by some unknown constant, then the difference between machines can be normalized away by centering their outputs around a mean of zero. 
 
-Problems:
+In general, we wish to preserve biological variability (that is, the "natural" variability of measurement inherent to almost any phenomena being studied; e.g. gene expression levels, ion intensity levels, microarray signal intensity), and to remove all other kinds of unwanted variability (e.g. errors in pipetting, sample collection, lab hardware etc.). Note that the terms "biological" and "technical" variability are sufficiently synonymous with "wanted" and "unwanted" variability in most contexts. 
+
+### Problems
 
 * It's difficult to differentiate between biological and technical variability after the fact.
 * It's difficult to deal with situations where it's not possible to normalize away unknown quantities of technical variation even from known sources of technical variability (e.g. dilution amounts/dry weights between different biofluids, e.g. urine and blood samples). 
