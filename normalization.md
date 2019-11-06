@@ -28,12 +28,17 @@ MA currently does a log2 transform, followed by median-normalization. This is si
 * A log transform decouples a *multiplicative error term* into an *additive* one (see [1], model 1). This works for microarray data, where variance increases with signal intensity. A log transform also compresses the range for metabolites that have a large range of values. However, this sometimes has the unintended side effect of increasing (in relative terms) the variance of metabolites that otherwise only have a small range of values. The vignette in the `/vsn` folder illustrates this for a particular LC dataset. 
 * Sample-wise median normalization removes variation *between* samples (regardless of whether this variation is unwanted or not), by shifting (subtracting) each value by the median of the respective sample median. This is used  for microarray data to fit a linear model (See [1], model 1 or 2). 
 
-### Recommended Normalization Procedure - `vsn`
+## Recommended Normalization Procedure(s)
+
+`vsn` appears to be a clear-cut winner [2, 3]. However, it rather suffers from mathematical opacity, and in a sense is slightly overkill - its main purpose is to remove correlation between means and variances. This is germaine to microarray data because the data are meant to fit a linear model [1, model 2] of covariate (i.e. "true signal"), an additive background term, an multiplicative error term and an additive error term. Metabolomics data bypasses this step straight into t-tests and the like. The one advantage of removing correlation between means and variances is that the t-test requires means and variances to be independent [4]. 
+
+The "data science" way around this is to throw all the normalization methods at the data, and take a consensus of some kind. This can be somewhat manually achieve with a web tool, [`normalyzerDE`](http://quantitativeproteomics.org/normalyzerde) that does normalization and comparison of results; I haven't tried it out yet. A web tool named `NOREVA`/`Metapre`, based on [3], is also purportedly somewhere out there, but I never did find it (links within the publication are dead).
+
+### `vsn`
 
 It looks like vsn is a good contender out of all contemporary methods, being ranked as the best most of the time according to [2] and [3]. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity"[3] (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent; a variance-stabilizing transform which makes mean and sample un-correlated does help (see the `meanSdPlot()` function in the vsn package).
-
-There's a Swedish web tool that does normalization and comparison of results; I haven't tried it out yet. A web tool named `NOREVA`/`Metapre`, based on [3], is also purported somewhere out there, but I never did find it (links within the publication are dead).
 
 * [1] There is no silver bullet – a guide to low-level data transforms and normalisation methods for microarray data. Kreil DP et. al., Brief Bioinform. (2005)
 * [2] A systematic evaluation of normalization methods in quantitative label-free proteomics, Välikangas T et. al., Brief Bioinform. 2018
 * [3] Performance Evaluation and Online Realization of Data-driven Normalization Methods Used in LC/MS based Untargeted Metabolomics Analysis, Bo Li et. al., Sci Rep 2016.
+* [4] The probable error of the mean
