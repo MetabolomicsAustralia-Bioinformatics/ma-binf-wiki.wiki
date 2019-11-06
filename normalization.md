@@ -4,13 +4,17 @@ This should serve as a first introductory text in normalization, before moving o
 
 ### Why Normalize
 
-The point of normalization is to preserve biological variability (that is, the "natural" variability of measurement inherent to almost any phenomena being studied; e.g. gene expression levels, ion intensity levels, microarray signal intensity), and to remove all other kinds of unwanted variability (e.g. errors in pipetting, sample collection, lab hardware etc.). Problems:
+The aim of normalization is to preserve biological variability (that is, the "natural" variability of measurement inherent to almost any phenomena being studied; e.g. gene expression levels, ion intensity levels, microarray signal intensity), and to remove all other kinds of unwanted variability (e.g. errors in pipetting, sample collection, lab hardware etc.). Note that the terms "biological" and "technical" variability are sufficiently synonymous with "wanted" and "unwanted" variability in most contexts. 
 
-* It's difficult to tell after the fact which is biological and which is technical variability.
-* It's generally easy to normalize away known sources of technical variability. It's less easy to deal with situations where it's not possible to normalize away unknown quantities of technical variation even from known sources of technical variability (e.g. dilution amounts/dry weights between different biofluids, e.g. urine and blood samples). 
+Problems:
+
+* It's difficult to differentiate between biological and technical variability after the fact.
+* It's difficult to deal with situations where it's not possible to normalize away unknown quantities of technical variation even from known sources of technical variability (e.g. dilution amounts/dry weights between different biofluids, e.g. urine and blood samples). 
 * It's especially difficult to normalize away *unknown* sources of technical variability. 
 
-One useful paradigm/philosophy/principle of normalization, then, is to apply a blunt instrument method which removes *all* variation (biological or not), leaving only *known sources of variation of interest* - mostly concentrating on *inter-sample variability*. For instance, to remove variation *between* samples, we may subtract the sample mean from each sample value, such that all sample means are centred to zero. If each of the samples are from different biofluids, for example, which we may expect to yield different average levels of a certain metabolite (glucose, for instance, would be higher in blood than in urine), then this difference is simply discarded as irrelevant. 
+One useful paradigm/philosophy/principle of normalization, then, is to apply a blunt instrument approach which preserves only *known sources of variation of interest*, removing all other sources of variation. For instance, to remove variation *between* samples, we may subtract the sample mean from each sample value, such that all sample means are centred to zero. If each of the samples are from different cell types (which have different cell sizes), for example, which we may expect to yield different average levels of a certain metabolite, but difference between cell sizes is *not* the biological factor of interest, then we might choose to ignore this variability between cell types. 
+
+This approach works especially well for experiments with very few (less than half a dozen; ideally only one or two) variables of interest, because it becomes very easy to distinguish between variability of the phenomena under study, and (unwanted) error arising from execution of the experiment. Anything else that detracts from this paradigm becomes trickier to deal with, and this is increasingly problematic in the "*measure everything first, ask questions later*" data-mining approach these days. 
 
 ### Current Normalization Procedure
 
