@@ -10,7 +10,7 @@ The point of normalization is to preserve biological variability (that is, the "
 * It's generally easy to normalize away known sources of technical variability. It's less easy to deal with situations where it's not possible to normalize away unknown quantities of technical variation even from known sources of technical variability (e.g. dilution amounts/dry weights between different biofluids, e.g. urine and blood samples). 
 * It's especially difficult to normalize away *unknown* sources of technical variability. 
 
-The general principle of normalization, then, is to then apply a blunt instrument method that removes *all* variation (biological or not), and leave only *known sources of variation of interest* - mostly concentrating on *inter-sample variability*. For instance, to remove variation *between* samples, we may subtract the sample mean from each sample value, such that all sample means are centred to zero. If each of the samples are from different biofluids, for example, which we may expect to yield different average levels of a certain metabolite (glucose, for instance, would be higher in blood than in urine), then this difference is simply disregarded as irrelevant. 
+One useful paradigm/philosophy/principle of normalization, then, is to apply a blunt instrument method which removes *all* variation (biological or not), leaving only *known sources of variation of interest* - mostly concentrating on *inter-sample variability*. For instance, to remove variation *between* samples, we may subtract the sample mean from each sample value, such that all sample means are centred to zero. If each of the samples are from different biofluids, for example, which we may expect to yield different average levels of a certain metabolite (glucose, for instance, would be higher in blood than in urine), then this difference is simply discarded as irrelevant. 
 
 ### Current Normalization Procedure
 
@@ -19,4 +19,12 @@ MA currently does a log2 transform, followed by median-normalization. This is si
 * A log transform decouples a *multiplicative error term* into an *additive* one (see [1], model 1). This works for microarray data, where variance increases with signal intensity. I have also (anecdotally) observed LC data to have such similar behaviour. 
 * Sample-wise median normalization removes variation *between* samples (regardless of whether this variation is unwanted or not), by shifting (subtracting) each value by the median of the respective sample median. This is used  for microarray data to fit a linear model (See [1], model 1 or 2). 
 
+### Recommended Normalization Procedure - `vsn`
+
+It looks like vsn is a good contender out of all contemporary methods, being ranked as the best most of the time according to [2] and [3]. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity"[3] (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent; a variance-stabilizing transform which makes mean and sample un-correlated does help (see the `meanSdPlot()` function in the vsn package).
+
+There's a Swedish web tool that does normalization and comparison of results; I haven't tried it out yet. A web tool named `NOREVA`/`Metapre`, based on [3], is also purported somewhere out there, but I never did find it (links within the publication are dead).
+
 [1] There is no silver bullet – a guide to low-level data transforms and normalisation methods for microarray data. Kreil DP et. al., Brief Bioinform. (2005)
+[2] A systematic evaluation of normalization methods in quantitative label-free proteomics, Välikangas T et. al., Brief Bioinform. 2018
+[3] Performance Evaluation and Online Realization of Data-driven Normalization Methods Used in LC/MS based Untargeted Metabolomics Analysis, Bo Li et. al., Sci Rep 2016.
