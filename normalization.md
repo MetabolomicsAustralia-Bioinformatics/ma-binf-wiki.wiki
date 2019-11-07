@@ -21,7 +21,7 @@ One useful paradigm/philosophy/principle of normalization, then, is to apply a b
 
 This approach works especially well for experiments with very few (less than half a dozen; ideally only one or two) variables of interest, because it becomes very easy to distinguish between variability of the phenomena under study, and (unwanted) error arising from execution of the experiment. Anything else that detracts from this paradigm becomes trickier to deal with. 
 
-### Current Normalization Procedure
+## Current Normalization Procedure
 
 MA currently does a log2 transform, followed by median-normalization. This is similar to the method introduced in [1]. To re-iterate (from [1]), the advantages of this procedure are:
 
@@ -30,7 +30,10 @@ MA currently does a log2 transform, followed by median-normalization. This is si
 
 The "data science" way around this is to throw all the normalization methods at the data, and take a consensus of some kind. This can be manually achieved with a web tool, [`normalyzerDE`](http://quantitativeproteomics.org/normalyzerde) that does normalization and comparison of results; I haven't tried it out yet. A web tool named `NOREVA`/`Metapre`, based on [3], is also purportedly somewhere out there, but I never did find it (links within the publication are dead).
 
+## Other Normalization Procedures
+
 [[https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/blob/master/assets/lc-norm-eval.png]]
+> Accuracy of different normalization methods, from [3]. Each number in each cell represents (`true positive rate` + `false negative rate`)/(true positive rate + false positive rate + true negative rate + false negative rate) = (`true positive rate` + `false negative rate`)/2. The left heatmap represents the **MTBLS28** dataset with positive-mode ESI, the right with negative-mode ESI.
 
 **`vsn`** - It looks like `vsn` is a good contender out of all contemporary methods, being ranked as the best most of the time according to [2] and [3]. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity"[3] (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent; a variance-stabilizing transform which makes mean and sample un-correlated does help (see the `meanSdPlot()` function in the vsn package).
 
