@@ -32,7 +32,9 @@ The "data science" way around this is to throw all the normalization methods at 
 
 **`vsn`** - It looks like `vsn` is a good contender out of all contemporary methods, being ranked as the best most of the time according to [2] and [3]. It's classed as a method that "adjust(s) biases among various metabolites to reduce heteroscedasticity"[3] (as opposed to a method that removes unwanted between-sample variation). Notably, for microarray data, feature sample mean and feature sample variances are known to be positively correlated, which is not ideal given that a t-test requires mean and variance to be independent; a variance-stabilizing transform which makes mean and sample un-correlated does help (see the `meanSdPlot()` function in the vsn package).
 
-**`Quantile normalization`** - 
+**Quantile normalization** - 
+
+**Probabilistic Quotient Normaliation (PQN)** - 
 
 One advantage of removing correlation between means and variances is that the t-test requires means and variances to be independent [4].(You may notice that ["uncorrelated" and "independent" are not the same](https://en.wikipedia.org/wiki/Normally_distributed_and_uncorrelated_does_not_imply_independent), but by and large, statistical independence is too difficult to ascertain in practice).
 
