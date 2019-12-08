@@ -2,8 +2,9 @@
 
 # Statistics for "Semi-targeted" Analysis
 
-"Semi-targeted" in the sense that a set of 200 - 300 reference metabolites are injected and quantitated along with the samples, as opposed to a purely untargeted study which would only process the samples.
+"Semi-targeted" in the sense that a set of 200 - 300 reference metabolites are injected and quantitated along with the samples, as opposed to a purely untargeted study which would only process the samples. Normalization is *not* included in this section; it has its own section below.
 
+* **Overview**
 * **Basic Experimental Design** - h<sub>&theta;</sub>
 * **Statistical power and sample size**
 * [**Quality checks**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-qc) - standard error of the mean, and coefficient of variation. 
