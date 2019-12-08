@@ -33,5 +33,5 @@ Long, introductory text to normalization [here](https://github.com/MetabolomicsA
 
 * **Basic Experimental Design** - h<sub>&theta;</sub>
 * **Statistical power and sample size**
-* **Quality checks** - standard error of the mean, and coefficient of variation. 
+* [**Quality checks**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-qc) - standard error of the mean, and coefficient of variation. 
 * **Differential Abundance** - t-tests and the Mann-Whitney U test. 
