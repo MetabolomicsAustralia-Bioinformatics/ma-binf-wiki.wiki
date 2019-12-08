@@ -34,5 +34,4 @@ Long, introductory text to normalization [here](https://github.com/MetabolomicsA
 * **Basic Experimental Design** - h<sub>&theta;</sub>
 * **Statistical power and sample size**
 * **Standard Error of the Mean** 
-* **Differential Abundance** - t-tests and the Mann-Whitney U test.
-* 
+* **Differential Abundance** - t-tests and the Mann-Whitney U test. <img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
