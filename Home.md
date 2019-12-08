@@ -1,4 +1,13 @@
-*written by [Don Teng](https://github.com/Don86), last updated 1 Nov 2019.*
+*written by [Don Teng](https://github.com/Don86), last updated 9 Dec 2019.*
+
+# Statistics for "Semi-targeted" Analysis
+
+"Semi-targeted" in the sense that a set of 200 - 300 reference metabolites are injected and quantitated along with the samples, as opposed to a purely untargeted study which would only process the samples.
+
+* **Basic Experimental Design** - h<sub>&theta;</sub>
+* **Statistical power and sample size**
+* [**Quality checks**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-qc) - standard error of the mean, and coefficient of variation. 
+* **Differential Abundance** - t-tests and the Mann-Whitney U test. 
 
 # Pathway Analysis
 
@@ -26,12 +35,3 @@ These are just here for the record. These are more advanced, but aren't actually
 # Normalization
 
 Long, introductory text to normalization [here](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/normalization). 
-
-# Statistics for "Semi-targeted" Analysis
-
-"Semi-targeted" in the sense that a set of 200 - 300 reference metabolites are injected and quantitated along with the samples, as opposed to a purely untargeted study which would only process the samples.
-
-* **Basic Experimental Design** - h<sub>&theta;</sub>
-* **Statistical power and sample size**
-* [**Quality checks**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-qc) - standard error of the mean, and coefficient of variation. 
-* **Differential Abundance** - t-tests and the Mann-Whitney U test. 
