@@ -26,3 +26,13 @@ These are just here for the record. These are more advanced, but aren't actually
 # Normalization
 
 Long, introductory text to normalization [here](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/normalization). 
+
+# Statistics for "Semi-targeted" Analysis
+
+"Semi-targeted" in the sense that a set of 200 - 300 reference metabolites are injected and quantitated along with the samples, as opposed to a purely untargeted study which would only process the samples.
+
+* **Basic Experimental Design** - h<sub>&theta;</sub>
+* **Statistical power and sample size**
+* **Standard Error of the Mean** 
+* **Differential Abundance** - t-tests and the Mann-Whitney U test.
+* 
