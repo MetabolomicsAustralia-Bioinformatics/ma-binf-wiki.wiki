@@ -29,7 +29,7 @@ Where *s* is the sample standard deviation, and *n* is the sample size. Notice t
 
 SEM is sometimes known as just "standard error", but I avoid using that because "standard error" means something else entirely in the context of linear regression. 
 
-## Coefficient of Variation (CoV, or CV)
+## 2. Coefficient of Variation (CoV, or CV)
 
 This is a slightly confusing one. CoV is the most useful when comparing different measurements that have different units of measurements. It's given by:
 
@@ -51,7 +51,7 @@ Say we have the question: which set of measurements is more variable, heights or
 
 In metabolomics, using CoV is a little confusing (but is still valid) because all measurements are already on the same scale anyway (some kind of metabolite abundance/intensity, depending on the lab hardware being used), so comparing standard deviations would have sufficed. 
 
-### 2. Potential pitfalls
+### CoV: Potential pitfalls
 
 Admittedly, none of which are relevant to metabolomics.
 
