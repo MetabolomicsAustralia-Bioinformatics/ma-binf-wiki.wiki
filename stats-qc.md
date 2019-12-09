@@ -69,4 +69,16 @@ In metabolomics, using CoV is a little confusing (but is still valid) because al
 
 ## 2. Example on a test dataset
 
-![alt text](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/blob/master/assets/meansd-cov-trtmt.pdf "Logo Title Text 1")
+This example shows the use of CV and SEM on a dataset of 168 metabolites, with two groups: "treatment" and "control" (n=6 each). 
+
+For the treatment group:
+![alt text](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/blob/master/assets/meansd-cov-trtmt.png "treatment group QC")
+
+And the control group:
+![alt text](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/blob/master/assets/meansd-cov-ctrl.png "control group QC")
+
+For both plots:
+
+* The vertical axes comprise of (from the top) mean and s.d. of raw abundances, CoV, and SEM. All of these are within-group measurements.
+* The horizontal axis comprises of the metabolites (names not shown). 
+* The vertical blue lines running through all the plots indicate that these metabolites were found to be differentially abundant, at p-value of 0.05 and FDR of 0.05, using the Benjamini-Hochberg procedure for multiple hypothesis testing correction.
