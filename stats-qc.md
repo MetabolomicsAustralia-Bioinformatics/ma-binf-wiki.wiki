@@ -1,8 +1,13 @@
 # Statistical Quality Checks
 
-The following two statistical quality checks are conducted on the dataset, before any differential abundance analysis (or other such statistical tests) is carried out. What this entails (eventually) is removing metabolites where intra-group (or inter-group) variability is too high, such that if they are not removed (a) the variance of the data set is inflated and (b) multiple-corrections procedures would subsequently become too punitive.
+### Intro
 
-Note that if variance is too high, these would likely fail in subsequent t-tests anyway, given typical experimental sample sizes (single-digit sample sizes).
+The following two statistical quality checks are conducted on the raw abundance values of the dataset, before any differential abundance analysis (or other such statistical tests) is carried out. The end result removes metabolites where intra-group (or inter-group) variability is too high, because these are judged to have been to high as to be reliably reproducible. 
+
+If these "highly-variable" metabolites are not removed: 
+* The total variance of the data set would be greater (for any reasonable covariance matrix)
+* these would likely fail in t-tests anyway, given typical experimental sample sizes which are very small (probably single-digit)
+* Multiple-corrections procedures might subsequently become more punitive, since they are adjusting for more hypotheses being tested.
 
 This entails checking the measurement of each metabolite. The ideal case is for within-group variance to be zero, e.g.:
 
