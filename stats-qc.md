@@ -66,3 +66,7 @@ In metabolomics, using CoV is a little confusing (but is still valid) because al
 * CoV also produces unexpectedly different results for the same measurements on different scales. e.g. these two sets of temperature measurements will have different CoV's, even though they are actually the measurements of the same physical properties:
     * Celsius: [0, 10, 20, 30, 40]
     * Farenheit: [32, 50, 68, 86, 104]
+
+## 2. Example on a test dataset
+
+![alt text](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/blob/master/assets/meansd-cov-trtmt.pdf "Logo Title Text 1")
