@@ -1,5 +1,9 @@
 # Statistical Quality Checks
 
+The following two statistical quality checks are conducted on the dataset. 
+
+Really, you don't actually need to do *anything* if the statistical
+
 This entails checking the measurement of each metabolite. The ideal case is for within-group variance to be zero, e.g.:
 
 | Sample | Group     | my_metabolite |
@@ -13,7 +17,7 @@ This entails checking the measurement of each metabolite. The ideal case is for 
 
 If within-group variation is too high, subsequent differential-abundance tests can (and should) fail.
 
-## Standard Error of the Mean (SEM)
+## 1. Standard Error of the Mean (SEM)
 
 This is an estimate of the difference between a sample mean, and the true population mean, which we'd ideally like to be as small as possible. We calculate SEM per metabolite, per group. Given by:
 
@@ -31,7 +35,7 @@ SEM is sometimes known as just "standard error", but I avoid using that because 
 
 This is a confusing one. CoV is actually the most useful when comparing different measurements that have different units of measurements. For instance, say we have the following descriptive statistics of a group of individuals:
 
-### Potential pitfalls
+### 2. Potential pitfalls
 
 Admittedly, none of which are relevant to metabolomics.
 
