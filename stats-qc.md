@@ -82,3 +82,4 @@ For both plots:
 * The vertical axes of each subplot comprise of (from the top) mean and s.d. of raw abundances, CoV, and SEM. All of these are within-group measurements. For the top subplots, blue dots and red dots indicate the mean and standard deviation respectively. Note the logarithmic scale.
 * The horizontal axis comprises of the metabolites (names not shown). 
 * The vertical blue lines running through all the plots indicate that these metabolites were found to be differentially abundant, at p-value of 0.05 and FDR of 0.05, using the Benjamini-Hochberg procedure for multiple hypothesis testing correction.
+* CoV and SEM values for differentially abundant metabolites are, indeed, very low (though, of course, the reverse is not necessarily true: not all those with low CoV and SEM values will be differentially abundant).
