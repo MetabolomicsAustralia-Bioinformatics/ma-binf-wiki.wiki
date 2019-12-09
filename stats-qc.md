@@ -1,8 +1,8 @@
 # Statistical Quality Checks
 
-The following two statistical quality checks are conducted on the dataset. 
+The following two statistical quality checks are conducted on the dataset, before any differential abundance analysis (or other such statistical tests) is carried out. What this entails (eventually) is removing metabolites where intra-group (or inter-group) variability is too high, such that if they are not removed (a) the variance of the data set is inflated and (b) multiple-corrections procedures would subsequently become too punitive.
 
-Really, you don't actually need to do *anything* if the statistical
+Note that if variance is too high, these would likely fail in subsequent t-tests anyway, given typical experimental sample sizes (single-digit sample sizes).
 
 This entails checking the measurement of each metabolite. The ideal case is for within-group variance to be zero, e.g.:
 
@@ -26,8 +26,6 @@ This is an estimate of the difference between a sample mean, and the true popula
 Where *s* is the sample standard deviation, and *n* is the sample size. Notice that there are two ways to make SEM as small as possible:
 * a very small standard deviation, or
 * a very large sample size
-
-If SEM is "too large", this *might* mean that 
 
 SEM is sometimes known as just "standard error", but I avoid using that because "standard error" means something else entirely in the context of linear regression. 
 
