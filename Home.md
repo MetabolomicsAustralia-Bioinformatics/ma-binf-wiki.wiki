@@ -5,7 +5,7 @@
 "Semi-targeted" in the sense that a set of 200 - 300 reference metabolites are injected and assessed along with the samples, so as to get a more confident idea of compound identification/annotation further on, as opposed to a purely untargeted study which would only process the samples. Normalization is *not* included in this section; it has its own section below.
 
 * [**Overview**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-overview)
-* **Basic Experimental Design** - h<sub>&theta;</sub>
+* **Basic Experimental Design**
 * **Statistical power and sample size**
 * [**Quality checks**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-qc) - standard error of the mean (SEM), and coefficient of variation (CoV). 
 * **Differential Abundance** - t-tests and the Mann-Whitney U test. 
