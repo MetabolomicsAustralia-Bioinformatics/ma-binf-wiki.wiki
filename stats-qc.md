@@ -15,13 +15,15 @@ If within-group variation is too high, subsequent differential-abundance tests c
 
 ## Standard Error of the Mean (SEM)
 
-This is an estimate of the difference between a sample mean, and the true population mean, which we'd ideally like to be as small as possible. Given by:
+This is an estimate of the difference between a sample mean, and the true population mean, which we'd ideally like to be as small as possible. We calculate SEM per metabolite, per group. Given by:
 
 <img src="https://latex.codecogs.com/gif.latex?SEM=\frac{s}{\sqrt{n}}" title="SEM=\frac{s}{\sqrt{n}}" />
 
 Where *s* is the sample standard deviation, and *n* is the sample size. Notice that there are two ways to make SEM as small as possible:
 * a very small standard deviation, or
 * a very large sample size
+
+If SEM is "too large", this *might* mean that 
 
 SEM is sometimes known as just "standard error", but I avoid using that because "standard error" means something else entirely in the context of linear regression. 
 
@@ -31,4 +33,9 @@ This is a confusing one. CoV is actually the most useful when comparing differen
 
 ### Potential pitfalls
 
-Admittedly, none of which are applicable to metabolomics data.
+Admittedly, none of which are relevant to metabolomics.
+
+* CoV becomes unreliable when the mean is near zero, simply due to how the arithmetic works.
+* CoV also produces unexpectedly different results for the same measurements on different scales. e.g. these two sets of temperature measurements will have different CoV's, even though they are actually the measurements of the same physical properties:
+    * Celsius: [0, 10, 20, 30, 40]
+    * Farenheit: [32, 50, 68, 86, 104]
