@@ -31,7 +31,7 @@ SEM is sometimes known as just "standard error", but I avoid using that because 
 
 ## 2. Coefficient of Variation (CoV, or CV)
 
-This is a slightly confusing one. CoV is the most useful when comparing different measurements that have different units of measurements. It's given by:
+This is a slightly confusing one. CoV is the most useful when comparing different measurements that have different units of measurement. It's given by:
 
 <img src="https://latex.codecogs.com/gif.latex?CoV=\frac{s.d}{mean}" title="CoV=\frac{s.d}{mean}" />
 
@@ -53,7 +53,7 @@ In metabolomics, using CoV is a little confusing (but is still valid) because al
 
 ### CoV: Potential pitfalls
 
-Admittedly, none of which are relevant to metabolomics.
+(Admittedly, none of these are relevant to metabolomics.)
 
 * CoV becomes unreliable when the mean is near zero, simply due to how the arithmetic works.
 * CoV also produces unexpectedly different results for the same measurements on different scales. e.g. these two sets of temperature measurements will have different CoV's, even though they are actually the measurements of the same physical properties:
