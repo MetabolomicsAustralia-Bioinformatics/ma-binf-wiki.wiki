@@ -7,7 +7,7 @@
 * [**Overview**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-overview)
 * **Basic Experimental Design** - h<sub>&theta;</sub>
 * **Statistical power and sample size**
-* [**Quality checks**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-qc) - standard error of the mean, and coefficient of variation. 
+* [**Quality checks**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-qc) - standard error of the mean (SEM), and coefficient of variation (CoV). 
 * **Differential Abundance** - t-tests and the Mann-Whitney U test. 
 
 # Pathway Analysis
