@@ -31,7 +31,25 @@ SEM is sometimes known as just "standard error", but I avoid using that because 
 
 ## Coefficient of Variation (CoV, or CV)
 
-This is a confusing one. CoV is actually the most useful when comparing different measurements that have different units of measurements. For instance, say we have the following descriptive statistics of a group of individuals:
+This is a slightly confusing one. CoV is the most useful when comparing different measurements that have different units of measurements. It's given by:
+
+<img src="https://latex.codecogs.com/gif.latex?CoV=\frac{s.d}{mean}" title="CoV=\frac{s.d}{mean}" />
+
+Where s.d. stands for "standard deviation".
+
+For example, say we have the following descriptive statistics of the heights and weights of a group of individuals:
+
+| measure | weight (kg) | height (m) |
+|---------|-------------|------------|
+| mean    | 80.2        | 1.77       |
+| s.d.    | 11.5        | 0.23       |
+| CoV     | 0.143       | 0.130      |
+
+Say we have the question: which set of measurements is more variable, heights or weight? We can't meaningfully make this comparison just based on means and standard deviations, because these are in different units of measurements (weight in kilograms, and height in metres). The answer is: weight is more variable, since its CoV of 0.143 is greater. As such, CoV sort of "standardizes" different measurements onto the same scale so that they're more comparable. 
+
+(More accurately: CoVs are dimensionless constants, that allow for such a comparison). 
+
+In metabolomics, using CoV is a little confusing (but is still valid) because all measurements are already on the same scale anyway (some kind of metabolite abundance/intensity, depending on the lab hardware being used), so comparing standard deviations would have sufficed. 
 
 ### 2. Potential pitfalls
 
