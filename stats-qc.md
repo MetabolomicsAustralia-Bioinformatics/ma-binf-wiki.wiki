@@ -31,6 +31,8 @@ SEM is sometimes known as just "standard error", but I avoid using that because 
 
 ## 2. Coefficient of Variation (CoV, or CV)
 
+>Notation: which ever abbreviation you elect to use ("CV" or "CoV"), remember to capitalize both the letters "C" and "V", because `cov`, or `Cov`, are canonically reserved for "
+
 This is a slightly confusing one. CoV is the most useful when comparing different measurements that have different units of measurement. It's given by:
 
 <img src="https://latex.codecogs.com/gif.latex?CoV=\frac{s.d}{mean}" title="CoV=\frac{s.d}{mean}" />
