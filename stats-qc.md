@@ -60,7 +60,7 @@ In metabolomics, using CoV is a little confusing (but is still valid) because al
 
 ### CoV: Potential pitfalls
 
-(Admittedly, none of these are relevant to metabolomics.)
+(Thankfully, none of these are relevant to metabolomics.)
 
 * CoV becomes unreliable when the mean is near zero, simply due to how the arithmetic works.
 * CoV also produces unexpectedly different results for the same measurements on different scales. e.g. these two sets of temperature measurements will have different CoV's, even though they are actually the measurements of the same physical properties:
