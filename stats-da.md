@@ -14,11 +14,14 @@ The setup of the t-test:
 
 Properties and assumptions:
 
-* **The data need not be drawn from a normal distribution** - This is never actually explicitly stated in the Student 1905 paper (only that the normal distribution is one such example distribution which satisfies certain mathematical assumptions in the construction of the t-test). Moreover, in the paper itself, example experiments using index and ring finger lengths did not make any claims about the distribution of the data.
+* **The data need not be drawn from a normal distribution** - This is never actually explicitly stated in the Student 1905 paper (only that the normal distribution is one such example distribution which satisfies certain mathematical assumptions in the construction of the t-test - see Student 1905, sections 2 to 4.). Moreover, in the paper itself, example experiments using index and ring finger lengths did not make any claims about the distribution of the data.
 * **Works for small sample sizes** - Again, in the original paper, the author used sample sizes as small as 4.
 * **** - 
 
 ## Mann–Whitney U test
 
-This is a statistical test that assess the *ranks* of each data point between groups, rather than the *magnitude* of the data points themselves. As a very obvious example, say we have the following data:
+This is a statistical test that assess the *ranks* of each data point between groups, rather than the *magnitude* of the data points themselves.
 
+### Properties
+
+* Likely to be unreliable (i.e. underpowered) for small sample sizes. Note that power calculations (the probability of wrongly failing to reject the null, i.e. false positive) may not even readily available for non-parametric tests). To be safe, n >= 20 is advisable - of course, the more the merrier.
