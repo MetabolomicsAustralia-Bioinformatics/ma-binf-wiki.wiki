@@ -1,4 +1,4 @@
-*written by [Don Teng](https://github.com/Don86), last updated 9 Dec 2019.*
+*written by [Don Teng](https://github.com/Don86), last updated 9 Jan 2020.*
 
 # Statistics for "Semi-targeted" Analysis
 
