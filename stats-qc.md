@@ -69,7 +69,7 @@ In metabolomics, using CoV is a little confusing (but is still valid) because al
 
 ## 2. Example on a test dataset
 
-This example shows the use of CV and SEM on a dataset of 168 metabolites, with two groups: "treatment" and "control" (n=6 each). 
+This example shows the use of CV and SEM on a dataset of 168 metabolites, with two groups: "treatment" and "control" (n=6 each). The aim of the plots are to show that *CoV and SEM values for differentially abundant metabolites are, indeed, very low, but the reverse is not necessarily true: not all those with low CoV and SEM values will be differentially abundant.*
 
 For the treatment group:
 ![alt text](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/blob/master/assets/meansd-cov-trtmt.png "treatment group QC")
