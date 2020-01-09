@@ -25,7 +25,7 @@ Click through for detailed descriptions and tutorials.
 These are just here for the record. These are more advanced, but aren't actually necessarily better for various reasons. 
 
 * [Reactome](https://reactome.org) - web app that does some exploratory visualization. Has a fairly major drawback that it only accepts, at most, a table of AUC values, *without* group information (i.e. no between-group comparisons are possible). 
-* [Biocyc ptools](http://bioinformatics.ai.sri.com/ptools/) -  Requires applying for a free academic license using Melbourne Uni credentials. Still figuring this one out.
+* [Biocyc ptools](http://bioinformatics.ai.sri.com/ptools/) -  This has a free number of logins, after which a paid license is required. Unfortunately, not a free academic license for Melbourne Uni staff.
 
 # `xcms` Parameter Selection
 
