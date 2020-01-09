@@ -7,7 +7,7 @@ Available in the Pathway Analysis module of `MetaboAnalyst.ca.` The word "enrich
 Pathway enrichment investigates the enrichment of pre-defined "subnetworks" of metabolic pathways, instead of the individual metabolites themselves (examples of subnetworks: Glycolysis, TCA cycle, pentose phosphate pathway, etc). The unit of study is thus the metabolic subnetwork, rather than the individual metabolites themselves. 
  * This is advantageous because a pathway could be enriched from the cumulative effect of many barely significant increases of metabolite fold change that would otherwise individually go undetected (e.g. by multiple t-tests).
  * Pathway enrichment analysis (specifically, the `global test` method; more details below) compares a "treatment" group against a "control" group, and assesses if potentially differentially abundant metabolites indicate if pre-defined pathways are potentially "different" in the treatment group. 
- * Note that when using the `globaltest` method, we are unable to assess the *direction* of this differentness; for example, we can only say that "the TCA cycle is behaving differently in the treatment group compared to the control group", but we can't say whether it was more or less active. 
+ * Note that when using the `globaltest` method, we are unable to assess the *direction* of this perturbation (nor would this necessarily make biological sense); for example, we can only say that "the TCA cycle is behaving differently in the treatment group compared to the control group", but we can't say whether it was more or less active. 
 
 There are 2 kinds of pathway enrichment analysis available:
 
