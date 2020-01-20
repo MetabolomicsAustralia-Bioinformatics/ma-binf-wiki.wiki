@@ -9,6 +9,7 @@
 * **Statistical power and sample size**
 * [**Quality checks**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-qc) - standard error of the mean (SEM), and coefficient of variation (CoV). 
 * [**Differential Abundance**](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/stats-da) - t-tests and the Mann-Whitney U test. 
+* [**Multiple hypothesis testing correction**] - Correcting for multiple differential abundance tests.
 
 # Pathway Analysis
 
