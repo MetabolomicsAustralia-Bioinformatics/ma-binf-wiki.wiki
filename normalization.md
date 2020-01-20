@@ -14,7 +14,7 @@ Generically speaking, the aim of normalization (not just within mass spec data) 
 
 In general, we wish to preserve biological variability (that is, the "natural" variability of measurement inherent to almost any phenomena being studied; e.g. gene expression levels, ion intensity levels, microarray signal intensity), and to remove all other kinds of unwanted variability (e.g. errors in pipetting, sample collection, lab hardware etc.). 
 
-In a sense, dealing with known sources of technical variability is easy, in the sense that one can just "do what feels right". Some examples of more difficult situations where intuition fails:
+In a sense, dealing with known sources of technical variability is easy, in the sense that one can just "do what feels right". Some methods are reviewed in [6](See table 2 for a review on different sample types, e.g. urine, cell extracts). Some examples of more difficult situations where intuition fails:
 
 1. It's difficult to differentiate between biological and technical variability after the fact.
 2. It's difficult to deal with situations where it's not possible to normalize away unknown quantities of technical variation even from known sources of technical variability (e.g. dilution amounts/dry weights between different biofluids, e.g. urine and blood samples). 
