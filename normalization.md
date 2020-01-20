@@ -52,4 +52,5 @@ One advantage of removing correlation between means and variances is that the t-
 * [2] A systematic evaluation of normalization methods in quantitative label-free proteomics, Välikangas T et. al., Brief Bioinform. 2018
 * [3] Performance Evaluation and Online Realization of Data-driven Normalization Methods Used in LC/MS based Untargeted Metabolomics Analysis, Bo Li et. al., Sci Rep 2016.
 * [4] The probable error of the mean, "Student" 1905
-* [5] Evaluation of statistical techniques to normalize mass spectrometry-based urinary metabolomics data, Cook et. al., Journal of Pharmaceutical and Biomedical Analysis, 5 Jan 2020
+* [5] Evaluation of statistical techniques to normalize mass spectrometry-based urinary metabolomics data, Cook et. al. 2020, Journal of Pharmaceutical and Biomedical Analysis, 5 Jan 2020
+* [6] Sample normalization methods in quantitative metabolomics, Wu et. al. 2016, Journal of Chromatography A, 22 Jan 2016
