@@ -55,13 +55,9 @@ The heart of `globaltest` is a variant of linear regression (generalized linear 
 
 ### Appendix
 
-* **Visually check your data after uploading**. In the steps immediately after upload, you'll get to preview what metabolites you've uploaded to see which ones have been successfully converted into KEGG/HMDB/SMPDB IDs. MetaboAnalyst.ca sometimes does this thing where, even after uploading *your* data, it will process *its own* example data. (For web devs: my best guess is that they haven't put into place an engine which explicitly deals with sync/async requests.)
-
-**Why don't I pay that much attention to "pathway impact"?**
-
-In summary, "pathways" were rather a mathematical over-abstraction of "things connected to other things". Unfortunately, the biological meaning of each node (actually, each compound) is promptly lost in this abstraction into a mathematical network. Analysis of pathway impact should include, somehow, Michaelis-Menten kinetics. 
-
-See [here](https://liorpachter.wordpress.com/2014/02/10/the-network-nonsense-of-albert-laszlo-barabasi/) for a scathing attack on (mis) use of graph theory in general. 
+* **Visually check your data after uploading**. In the steps immediately after upload, you'll get to preview what metabolites you've uploaded to see which ones have been successfully converted into KEGG/HMDB/SMPDB IDs. MetaboAnalyst.ca sometimes does this thing where, even after uploading *your* data, it will process *its own* example data. (For web devs: my best guess is that they haven't explicitly dealt with sync/async requests.) This error doesn't really crop up often enough to be 
+* The code on the sidebar doesn't always work. There are a number of non-trivial syntax difference between the website, and the `MetaboAnalystR` package. This is annoying when there are lots of datasets to process. 
+* **Why don't I pay that much attention to "pathway impact"?** - "pathways" were rather a mathematical over-abstraction of "things connected to other things". Unfortunately, the biological meaning of each node (actually, each compound) is lost in this abstraction into a mathematical network. See [here](https://liorpachter.wordpress.com/2014/02/10/the-network-nonsense-of-albert-laszlo-barabasi/) for a scathing analysis on the (mis)use of graph theory in general. 
 
 ### References
 
