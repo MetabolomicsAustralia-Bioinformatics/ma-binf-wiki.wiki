@@ -25,3 +25,14 @@ This is a statistical test that assess the *ranks* of each data point between gr
 ### Properties
 
 * Likely to be unreliable (i.e. underpowered) for small sample sizes. Note that power calculations (the probability of wrongly failing to reject the null, i.e. false positive) may not even readily available for non-parametric tests). To be safe, n >= 20 is advisable - of course, the more the merrier.
+* I'm uncertain as to how this will tend to perform under conditions where two groups would be clearly separated, but for a single outlier (this is a surprisingly common occurrence). Say we have the following abundance measurements of two study groups (case vs. control), with 5 samples each, for some metabolite X:
+
+| Group   | MetaboliteX    |
+|---------|----------------|
+| case    | 1,2,3,4,16     |
+| control | 10,11,12,13,14 |
+
+Note that the case group has a single outlier value of 16. This could be a real measurement, or a technical error; we'll never know. Interestingly:
+
+* **Mann Whitney U test** - U-value for this dataset is 5. The critical value of U at p < .05 is 2. This result is *not significant* at p < 0.05. 
+* **2-tailed t-test** - p = 0.0433. This result is *significant* at p < 0.05. 
