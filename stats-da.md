@@ -2,6 +2,8 @@
 
 > All happy families are alike; each unhappy family is unhappy in its own way. - [The Anna Karenina principle](https://en.wikipedia.org/wiki/Anna_Karenina_principle)
 
+This page covers two canonical statistical tests for assessing statistical significance of differential abundance between two sets of measurements (group1 vs. group 2), for a particular metabolite. 
+
 ## t-tests
 
 The Anna Karenina principle, applied in this context, means that the t-test needs a lot of conditions to be met before the null hypothesis can be rejected (i.e the data supports the hypothesis that there *is* a difference between group means): the sample sizes have to be large enough, sample variances have to be small enough, sample means have to be different enough...and so on. Only if all these conditions are met will the t-test "pass". 
@@ -14,9 +16,8 @@ The setup of the t-test:
 
 Properties and assumptions:
 
-* **The data need not be drawn from a normal distribution** - This is never actually explicitly stated in the Student 1905 paper (only that the normal distribution is one such example distribution which satisfies certain mathematical assumptions in the construction of the t-test - see Student 1905, sections 2 to 4.). Moreover, in the paper itself, example experiments using index and ring finger lengths did not make any claims about the distribution of the data.
+* **The data need not be drawn from a normal distribution** - This is never actually explicitly stated in the Student 1905 paper (only that the normal distribution is one such example distribution which satisfies certain mathematical assumptions in the construction of the t-test - see Student 1905, sections 2 to 4.). Moreover, in the paper itself, example datasets did not make any claims about the distribution of the data.
 * **Works for small sample sizes** - Again, in the original paper, the author used sample sizes as small as 4.
-* **** - 
 
 ## Mann–Whitney U test
 
