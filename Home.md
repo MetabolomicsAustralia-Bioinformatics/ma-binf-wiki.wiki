@@ -20,6 +20,11 @@ Click through for detailed descriptions and tutorials.
 * **[MetaboAnalyst: pathway enrichment analysis](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/Pathway-Enrichment-Analysis)** - for a list of enriched pathways for a treatment group, relative to a control group, given an input list of potentially differentially abundant metabolites. 
 * **[Pathview](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/pathview)** - **multi-omics tool**. Web app which maps genomic or metabolomic data onto a KEGG subnetwork. Not very reliable at the moment.
 
+# Multi-omics Analysis
+
+* **`mixOmics`** - specifically the `rCCA` workflow.
+* **set-enrichment methods** - Query omic(s) dataset(s) against predefined omic(s) set, to see which omic(s) sets are enriched in the datasets. 
+
 ### Extra Tools
 
 These are just here for the record. These are more advanced, but aren't actually necessarily better for various reasons. 
