@@ -33,7 +33,7 @@ regression analysis for fumarate dehydratase
 
 # rCCA
 
-*Canonical correlation* by itself is the maximal correlation between all possible linear combinations of two vectors, **X** and **Y**. This is opposed to straight-up linear (Pearson) correlation. The output is a series of correlation values, which is the length of the minimum of **length(X)** and **length(Y)**.
+*Canonical correlation* by itself is the maximal correlation between all possible linear combinations of two vectors, **X** and **Y**. This is opposed to straight-up linear (Pearson) correlation. The output is a series of correlation values, which is the minimum of **length(X)** and **length(Y)**.
 
 [In progress]
 
