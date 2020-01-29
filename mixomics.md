@@ -10,12 +10,7 @@ Summary tables about the various methods, reproduced from the tutorial:
 
 ### 1. Single 'Omics
 
-(Of little interest, because these are already available in either base-R, or MetaboAnalyst)
-
-| Framework Type | Function Name          |
-|----------------|------------------------|
-| unsupervised   | pca, ipca, sipca, spca |
-| supervised     | plsda, splsda          |
+(Ommitted for brevity, because these contain methods like PCA which are already available in either base-R, or MetaboAnalyst)
 
 ### 2. N-integration
 
@@ -35,6 +30,14 @@ N-integration refers to the joint analysis of multiple omics datasets, each with
 | supervised     | mint.plsda, mint.splsda |
 
 regression analysis for fumarate dehydratase
+
+# rCCA
+
+*Canonical correlation* by itself is the maximal correlation between all possible linear combinations of two vectors, **X** and **Y**. This is opposed to straight-up linear (Pearson) correlation. The output is a series of correlation values, which is the length of the minimum of **length(X)** and **length(Y)**.
+
+[In progress]
+
+A vignette of rCCA is available [here](http://mixomics.org/rcca-nutrimouse/). 
 
 ### Usage Tips
 
