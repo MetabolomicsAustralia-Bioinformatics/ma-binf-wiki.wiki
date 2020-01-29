@@ -37,3 +37,5 @@ Note that the case group has a single outlier value of 16. This could be a real 
 
 * **Mann Whitney U test** - U-value for this dataset is 5. The critical value of U at p < .05 is 2. This result is *not significant* at p < 0.05. 
 * **2-tailed t-test** - p = 0.0433. This result is *significant* at p < 0.05. 
+
+The best way to resolve this is to screen the metabolites which are on the edge (say, with p-values that are near the selected threshold of significance), and then make decisions on how conservative the analyst chooses to be. 
