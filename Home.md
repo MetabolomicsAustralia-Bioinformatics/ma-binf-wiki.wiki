@@ -22,8 +22,10 @@ Click through for detailed descriptions and tutorials.
 
 # Multi-omics Analysis
 
-* **`mixOmics`** - specifically the `rCCA` workflow.
+* **mixOmics** - specifically the `rCCA` workflow.
 * **set-enrichment methods** - Query omic(s) dataset(s) against predefined omic(s) set, to see which omic(s) sets are enriched in the datasets. 
+  * "Classical" GSEA
+  * GAGE
 
 ### Extra Tools
 
