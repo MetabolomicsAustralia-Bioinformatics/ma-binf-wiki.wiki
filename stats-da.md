@@ -8,7 +8,7 @@ This page covers two canonical statistical tests for assessing statistical signi
 
 The Anna Karenina principle, applied in this context, means that the t-test needs a lot of conditions to be met before the null hypothesis can be rejected (i.e the data supports the hypothesis that there *is* a difference between group means): the sample sizes have to be large enough, sample variances have to be small enough, sample means have to be different enough...and so on. Only if all these conditions are met will the t-test "pass". 
 
-The setup of the t-test:
+The setup of the two-tailed t-test:
 
 > H<sub>0</sub>: &mu;<sub>1</sub> - &mu;<sub>2</sub> = 0. i.e. there is no difference between group means.
 
@@ -39,3 +39,7 @@ Note that the case group has a single outlier value of 16. This could be a real 
 * **2-tailed t-test** - p = 0.0433. This result is *significant* at p < 0.05. 
 
 The best way to resolve this is to screen the metabolites which are on the edge (say, with p-values that are near the selected threshold of significance), and then make decisions on how conservative the analyst chooses to be. 
+
+## Correction for Multiple Comparisons
+
+When testing multiple hypotheses at once (on the order of at least a few hundred), even when each hypothesis is tested at a stringent p-value, we may still expect a handful of false positives. For instance, for 1000 hypotheses, each tested at alpha = 0.05, we could expect 20 false positives. In order to correct for this, we'd require some kind of procedure that accounts for *the increased number of hypotheses being tested*. 
