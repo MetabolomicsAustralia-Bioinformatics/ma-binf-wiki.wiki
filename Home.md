@@ -18,7 +18,8 @@ Click through for detailed descriptions and tutorials.
 
 * **[iPath3](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/ipath)** - for an overall view of your metabolites of interest on a global metabolic map. 
 * **[MetaboAnalyst: pathway enrichment analysis](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/Pathway-Enrichment-Analysis)** - for a list of enriched pathways for a treatment group, relative to a control group, given an input list of potentially differentially abundant metabolites. 
-* **[Pathview](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/pathview)** - **multi-omics tool**. Web app which maps genomic or metabolomic data onto a KEGG subnetwork. Not very reliable at the moment.
+* **[Pathview](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/pathview)** - **multi-omics tool**. Web app which maps genomic or metabolomic data onto a KEGG subnetwork. Not very reliable at the moment. The `gage` backend is quite versatile, but may be less applicable to metabolomics, in that `gage` is best used for datasets with tens of thousands of features (not unusual for RNA-seq or LFQ data); a few hundred features would be deemed insufficient.
+* **SBGNview** - Same functionality as `pathview`, but uses `SBGN` as a graphical display file format of choice. As of Feb 2020, `SBGNview` failed to install in a Mac (Catalina 10.15.3), Win10, or Ubuntu 18.04 LTS, so I'm just going to keep an eye on it.
 
 # Multi-omics Analysis
 
