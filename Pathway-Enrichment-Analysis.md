@@ -33,7 +33,7 @@ You'll then be presented with the KEGG/HMDB/etc. ID, submit data.
 5. **Specify pathway analysis algorithms**
  * Pathway Enrichment Analysis - Select `Global Test`
  * Pathway Topology Analysis - Select `Relative-betweenness Centrality`
- * Select a pathway library - choose your organism
+ * Select a pathway library - choose your organism, and the database to query against (KEGG or SMPDB). KEGG is more well-curated for the moment.
  * Specify a reference metabolome: keep the default selection: "Use all compounds in the selected pathways"
  * Click **Submit** to proceed.
 6. **Output** - See below. Click "Submit" again to get to a download screen, where you can download all the results of analysis. 
