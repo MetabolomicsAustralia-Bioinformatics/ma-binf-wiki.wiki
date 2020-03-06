@@ -15,7 +15,7 @@ There are 2 kinds of pathway enrichment analysis available:
 
 2. **From a table of values**. Using a table of (concentration/AUC/intensity...) values, with samples on the row names and compounds on the column names. Samples can be grouped, but this accepts only two experimental groups per run (i.e. only 1 pairwise comparison).
 
-There are two methods of assessing significance of enrichment: `globaltest`, or `global ANCOVA`. The pros and cons of either of each are still being assessed.
+There are two methods of assessing significance of enrichment: `globaltest`, or `global ANCOVA`. The pros and cons of either of each are still being assessed, but it's ultimately difficult to tell without a dedicated case-vs-control experiment with known inputs and known outputs.
 
 There are also two ways of assessing node "importance" via topological (i.e. graph theoretic) methods: relative-between-ness centrality or out-degree centrality. However, topological methods may not be as relevant to metabolomics because the biological importance of a node has no direct relationship to how many other nodes it's connected to (more of my thoughts in appendix section). 
 
