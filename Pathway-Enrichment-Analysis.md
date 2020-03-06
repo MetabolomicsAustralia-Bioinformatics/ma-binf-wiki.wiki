@@ -19,7 +19,7 @@ There are two methods of assessing significance of enrichment: `globaltest`, or 
 
 There are also two ways of assessing node "importance" via topological (i.e. graph theoretic) methods: relative-between-ness centrality or out-degree centrality. However, topological methods may not be as relevant to metabolomics because the biological importance of a node has no direct relationship to how many other nodes it's connected to (more of my thoughts in appendix section). 
 
-### Quickstart
+## How-To
 
 1. **Start** - from the homepage, select "Pathway Analysis" (roughly 2 o'clock on the wheel)
 2. **Data upload** - You'll be presented with two choices: *"a one-column compound list"* and "*a concentration table*". Select the latter. For the options:
@@ -38,7 +38,7 @@ You'll then be presented with the KEGG/HMDB/etc. ID, submit data.
  * Click **Submit** to proceed.
 6. **Output** - See below. Click "Submit" again to get to a download screen, where you can download all the results of analysis. 
 
-### Output
+## Output
 
 This returns a table with the columns:
 
@@ -49,11 +49,11 @@ This returns a table with the columns:
 | p, -log(p), Holm p, FDR | various incarnations of the p-value, of which FDR is of primary interest.                                                                                                                                                                                                     |
 | Impact                  | A topological measure of "pathway impact", depending on the algorithm selected. As mentioned, I don't wouldn't pay too much attention to this, because the impact of a pathway should be the result of an actual biological analysis, not from a graph-theoretic computation. |
 
-### How It Works (Roughly)
+## How It Works (Roughly)
 
 The heart of `globaltest` is a variant of linear regression (generalized linear model with a link function, for the interested), where all the metabolites and their coefficients are the independent variables, and the dependent variable are pre-defined functional processes (e.g. glycolysis). The aim is then to assess if the coefficients of regression are significantly different from zero. (More accurately, the the method assumes that all coefficients are identically distributed with a mean 0 and common variance *v*. The null hypothesis is to assess if *v* is nonzero). 
 
-### Appendix
+## Appendix
 
 * **Visually check your data after uploading**. In the steps immediately after upload, you'll get to preview what metabolites you've uploaded to see which ones have been successfully converted into KEGG/HMDB/SMPDB IDs. MetaboAnalyst.ca sometimes does this thing where, even after uploading *your* data, it will process *its own* example data. (For web devs: my best guess is that they haven't explicitly dealt with sync/async requests.) 
 * The code on the sidebar doesn't always work at the moment. That is, if you were to install `MetaboAnalystR v2.0.0` locally and try to run the script in `R Studio` or something, it won't run. At the time of this writing, there have been ~100 commits to `v2.0.0`, but no new release yet, so the current web version has probably changed enough to essentially cause `v2.0.0` to be deprecated. 
