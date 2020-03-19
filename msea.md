@@ -19,7 +19,9 @@ You'll then be presented with the KEGG/HMDB/etc. ID, submit data.
 3. **Data Integrity Check** - Verify that MetaboAnalyst.ca successfully read the number of samples and metabolites that you uploaded, and that two groups were detected. Click `Skip` to ignore missing value estimation. This is actually slightly misleading; selecting `skip` will impute missing values with the smallest non-zero missing value in your uploaded data.
 4. **Normalization** - Select "normalization by median" and "log transformation". Click **Normalize** to carry out the normalization, **View Result** to visualize the results of the normalization process, and **Proceed** to continue to the next step.
 5. **Parameters for enrichment analysis** - You'll be presented with a list of several types of metabolite-sets, you can choose any of them (or all). Ensure that the "Only use metabolite sets containing at least" checkbox is checked, and selected "2 compounds" from the dropdown list. Continue to the results by clicking the **Submit** button.
-6. **Results** - Near the top of the main results window, there's a **Network View**, and a **Barchart View**. The latter is more useful. It has the following results table:
+6. **Results** - Near the top of the main results window, there's a **Network View**, and a **Barchart View**. The latter is more useful. 
+
+## Output
 
 | Column         | Description                                                                         |
 |----------------|-------------------------------------------------------------------------------------|
