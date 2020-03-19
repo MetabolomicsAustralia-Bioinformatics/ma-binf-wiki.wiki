@@ -23,6 +23,10 @@ You'll then be presented with the KEGG/HMDB/etc. ID, submit data.
 
 ## Output
 
+There are two outputs: a chart of p-values and "Fold Enrichment", and a table of results.
+
+
+
 | Column         | Description                                                                         |
 |----------------|-------------------------------------------------------------------------------------|
 | Metabolite Set | Name of metabolite set                                                              |
