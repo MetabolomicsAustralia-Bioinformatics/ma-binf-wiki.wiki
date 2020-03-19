@@ -5,4 +5,18 @@ Given an input table of abundance values with two groups (e.g. case vs. control)
 This is largely similar to the pathway enrichment analysis module (docs [here](https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/wiki/Pathway-Enrichment-Analysis)), with a few key differences:
 
 * Only metabolite sets for homo sapiens are available. 
-* Choice of enrichment methodology appear to be more restricted, but this should not be a problem. This uses *over-representation analysis*, which is a *class* of methods rather than a specific algorithm in itself. (Read more about it on the [Wikipedia article](https://en.wikipedia.org/wiki/Pathway_analysis#Over-Representation_Analysis_or_Enrichment_Analysis_(ORA))) While I've recommended `globaltest` for pathway analysis, this may be using something more vanilla like the hypergeometric test (vanilla doesn't mean less efficacious). 
+* Choice of enrichment methodology appear to be more restricted, but this should not be a problem. This uses *over-representation analysis*, which is a *class* of methods rather than a specific algorithm in itself. (Read more about it on the [Wikipedia article](https://en.wikipedia.org/wiki/Pathway_analysis#Over-Representation_Analysis_or_Enrichment_Analysis_(ORA))) While I've recommended `globaltest` for pathway analysis, this may be using something more vanilla like the hypergeometric test (vanilla doesn't mean less effective). 
+
+## How-To
+
+1. **Start** - from the homepage, select "Enrichment Analysis" (roughly 1 o'clock on the wheel)
+2. **Data upload** - You'll be presented with three choices about the kind of input: *"list of compound names"*, "*a list of compounds with concentration values*", and *"a concentration table (quantitative enrichment analysis)"*. Select the third. For the input options:
+ * **Group label**: Select "Discrete (Classification)"
+ * **ID Type**: Compound names
+ * **Data format**: Samples in rows. 
+ * **Data File**: choose your file, and upload your data. 
+You'll then be presented with the KEGG/HMDB/etc. ID, submit data. 
+3. **Data Integrity Check** - Verify that MetaboAnalyst.ca successfully read the number of samples and metabolites that you uploaded, and that two groups were detected. Click `Skip` to ignore missing value estimation. This is actually slightly misleading; selecting `skip` will impute missing values with the smallest non-zero missing value in your uploaded data.
+4. **Normalization** - Select "normalization by median" and "log transformation". Click **Normalize** to carry out the normalization, **View Result** to visualize the results of the normalization process, and **Proceed** to continue to the next step.
+5. **Parameters for enrichment analysis** - You'll be presented with a list of several types of metabolite-sets, you can choose any of them (or all). Ensure that the "Only use metabolite sets containing at least" checkbox is checked, and selected "2 compounds" from the dropdown list. Continue to the results by clicking the **Submit** button.
+6. **Results**
