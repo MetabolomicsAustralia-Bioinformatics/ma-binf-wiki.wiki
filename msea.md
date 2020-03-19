@@ -25,7 +25,7 @@ You'll then be presented with the KEGG/HMDB/etc. ID, submit data.
 
 There are two outputs: a chart of p-values and "Fold Enrichment", and a table of results.
 
-
+[[https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/blob/master/assets/qea_0_dpi300_sample.png]]
 
 | Column         | Description                                                                         |
 |----------------|-------------------------------------------------------------------------------------|
