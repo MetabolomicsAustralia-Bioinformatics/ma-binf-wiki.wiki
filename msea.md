@@ -29,7 +29,7 @@ There are two outputs: a chart of p-values and "Fold Enrichment", and a table of
 ### Example Chart Output
 [[https://github.com/MetabolomicsAustralia-Bioinformatics/ma-binf-wiki/blob/master/assets/qea_0_dpi300_sample.png]]
 
-This provides a ranked view of the top 50 enriched metabolite sets, ranked by p-value. Fold Enrichment is calculated by dividing `Statistic` by `Expected` (see table below) to get a ratio. 
+This provides a ranked view of the top 50 enriched metabolite sets, ranked by p-value. Fold Enrichment is calculated by dividing `Statistic` by `Expected` (see table below) to get a ratio. (See some caveats in Appendix). 
 
 ## Table of Results
 
@@ -45,3 +45,6 @@ This provides a ranked view of the top 50 enriched metabolite sets, ranked by p-
 | FDR            | False discovery rate corrected p-value. Less conservative than Holm's P.            |
 | Details        | Creates a pop-up which shows more information about that particular metabolite set. |
 
+## Appendix
+
+* If `Fold enrichment = Statistic/Expected`, it somewhat worries me is that this implies the test statistic does not *a priori* already normalize for the size of the metabolite set in calculating the p-value. Unless it does, and the fold enrichment calculation is an erroneous calculation which normalizes for the `Expected` number of hits  (by simple division) *again*. 
