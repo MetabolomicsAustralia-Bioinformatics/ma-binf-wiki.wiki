@@ -17,7 +17,7 @@ The setup of the two-tailed t-test:
 Properties and assumptions:
 
 * **The data need not be drawn from a normal distribution** - This is never actually explicitly stated in the Student 1905 paper (only that the normal distribution is one such example distribution which satisfies certain mathematical assumptions in the construction of the t-test - see Student 1905, sections 2 to 4.). Moreover, in the paper itself, example datasets did not make any claims about the distribution of the data.
-* **Works for small sample sizes** - Again, in the original paper, the author used sample sizes as small as 4. [Here](https://stats.stackexchange.com/questions/37993/is-there-a-minimum-sample-size-required-for-the-t-test-to-be-valid) is a fairly well-reasoned (and well-cited) discussion on minimum sample sizes and power. 
+* **Works for small sample sizes** - Again, in the original paper, the author used sample sizes as small as 4. [Here](https://stats.stackexchange.com/questions/37993/is-there-a-minimum-sample-size-required-for-the-t-test-to-be-valid) is a fairly well-reasoned (and well-cited) discussion on minimum sample sizes and power on stats stackexchange. 
 
 ## Mann–Whitney U test
 
